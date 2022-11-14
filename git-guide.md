@@ -8,7 +8,7 @@ git init
 
 - 프로젝트에 .gitignore 파일 생성하고 다음을 작성.
 ```
-node_moduels
+node_moduels/
 .env
 ```
 
