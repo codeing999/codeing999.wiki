@@ -30,7 +30,7 @@ git clone 레포지토리주소
 github에서 레포지토리를 만든 후(이때는 README.md 생성하지 않고 만들기. 만들면 충돌나서 안올라감) 아래 명령어 입력
 
 ```terminal
-git init //현재 프로젝트를 git프로젝트로 만들기. .git 생성됨.
+git init //현재 프로젝트를 git프로젝트로 만들기. 폴더에서 확인 시 숨김파일로 .git 생성됨.
 git remote add origin 깃헙주소 //해당 깃헙레포지토리를 origin이라는 별칭으로하여 원격 저장소로 연결.
 git remote -v //원격저장소 목록 확인.
 git add .
