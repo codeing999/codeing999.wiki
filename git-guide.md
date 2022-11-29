@@ -166,6 +166,12 @@ git add .
 git commit -m "fixed untracked files"
 ```
 
+# 원격 레포지토리 변경
+```
+git remote remove origin //기존 원격 레포지토리 삭제
+git remote add origin https://github.com/계정/리포지토리 //새 레포지토리 추가
+```
+
 # github 기능
 
 ## Issues
