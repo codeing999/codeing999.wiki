@@ -73,14 +73,26 @@ hotfix : 출시 버전에서 발생한 버그를 수정 하는 브랜치
 # branch 관련 명령어
 
 ```
-git branch //현재 내 브랜치 확인
+git branch //현재 내 로컬 브랜치 확인
+git branch -v //로컬 브랜치 마지막 커밋 내역과 함께 확인
 git branch -r //원격 브랜치들 확인
-git branch -a //모든 브랜치들 확인
-git branch -v //브랜치 버젼까지 확인
+git branch -a //원격과 로컬 모두의 브랜치들 확인
+git branch --merged //이미 merged된 브랜치들 표시
+git branch --no-merged //아직 merge되지 않은 브랜치들 표시
+
 git branch 브랜치명 //로컬에 브랜치 생성
 git checkout -b 브랜치명 //로컬에 해당 브랜치 생성 후 switch까지
+git checkout -t 원격브랜치명 //원격의 브랜치를 로컬에 그대로 생성한 후 해당 브랜치로 이동. (tracking의 t인듯) 참고로 원격브랜치명은 'origin/[브랜치이름]'의 형태
+git checkout -b [생성할 브랜치명] [원격 브랜치명] //원격 브랜치를 원하는 이름으로 생성 후 해당 브랜치로 이동. 
+
+git checkout [원격브랜치명] //원격의 브랜치 참고하기. 참고만하는 것이라 푸쉬나 커밋 안되고 다른 브랜치로 이동하면 사라짐.
 
 git reflog //branch 끼리 일치 여부 확인.
+
+git branch -d 브랜치명 //브랜치 삭제. 아직 merge하지 않은 커밋을 담고 있는 경우 삭제되지 않음.
+git branch -D 브랜치명 //브랜치 강제 삭제.
+
+git branch -m [브랜치명A] [브랜치명B] //A브랜치의 이름을 B로 변경.
 ```
 
 ## 완료된 branch 삭제하고 새 브랜치 만들기
